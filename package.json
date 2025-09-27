@@ -1,0 +1,21 @@
+{
+  "name": "copilot-code-generation",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "bun run index.ts",
+    "dev": "bun run --watch index.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@github/copilot-language-server": "^1.375.0",
+    "marked": "^16.3.0",
+    "uuid": "^13.0.0"
+  }
+}
